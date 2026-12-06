@@ -1,0 +1,27 @@
+[
+  {
+    "name": "shoes",
+    "slug": "shoes",
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+  },
+  {
+    "name": "pant",
+    "slug": "pants-bottomwear",
+    "imageUrl": "https://image.hm.com/assets/hm/3e/32/3e3212c5c7a12e54fbb7c16ac8c5b46592b8c6f7.jpg?imwidth=396"
+  },
+  {
+    "name": "shirt",
+    "slug": "shirts",
+    "imageUrl": "https://image.hm.com/assets/hm/f1/b8/f1b8308f0756851db110ccfcb198c0f6a34cc9d7.jpg?imwidth=396"
+  },
+  {
+    "name": "sunglass",
+    "slug": "sunglasses",
+    "imageUrl": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+  },
+  {
+    "name": "watch",
+    "slug": "watches",
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp"
+  }
+]

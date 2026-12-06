@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" fill="none">
+  <defs>
+    <linearGradient id="room" x1="240" y1="0" x2="240" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDE5D8"/>
+      <stop offset="1" stop-color="#9DAC8C"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="120" y1="390" x2="120" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BD8059"/>
+      <stop offset="1" stop-color="#865239"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h480v640H0z"/>
+  <path stroke="#F8F5EA" stroke-width="12" d="M44 0v640m188-640v640m188-640v640M0 207h480"/>
+  <path fill="#C5D0BC" d="M44 207h188v215H44z"/>
+  <path fill="#E8E8D9" d="M54 217h168v195H54z"/>
+  <path fill="#526752" d="M270 640V435c45-64 91-73 144-3v208H270Z"/>
+  <path fill="#788B6B" d="M310 453c-5-92-59-134-76-63-37-74-79-35-43 35-71-9-67 51 3 53 24 61 74 28 45-23 42 39 82 8 28-23 44 17 65-19 22-36 49 15 71-23 21-43Z"/>
+  <path fill="url(#pot)" d="m72 430 96 2-13 117c-2 15-14 25-29 25h-12c-15 0-27-10-29-25L72 430Z"/>
+  <path fill="#A56545" d="M67 417h106v25H67z"/>
+  <path stroke="#657E5E" stroke-width="13" d="M120 419c-5-82-32-115-71-142m73 141c18-93 53-126 103-139m-104 141c-3-105 11-172 44-211"/>
+  <path fill="#7B9A6E" d="M45 275c-54-43-22-85 28-46 22-49 69-27 44 19 47 7 39 57-10 56-23 43-67 22-44-20-42 25-72-13-18-35Zm115-40c-48-47-10-88 34-44 29-48 73-20 41 23 47 13 32 60-16 52-29 40-68 13-39-26-45 19-69-24-20-36Z"/>
+  <path fill="#475A4A" d="M0 588h480v52H0z"/>
+</svg>

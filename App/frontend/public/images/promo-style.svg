@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" fill="none">
+  <defs>
+    <linearGradient id="fabric" x1="35" y1="43" x2="431" y2="625" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D3CA"/>
+      <stop offset="1" stop-color="#B37668"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fabric)" d="M0 0h480v640H0z"/>
+  <path fill="#F2E6DE" fill-opacity=".5" d="M26 0h136v640H26z"/>
+  <path fill="#B56B58" d="m238 115-61 31-49 54 31 40 29-20-12 248c40 23 130 23 172 0l-12-248 29 20 31-40-49-54-61-31c-17 37-54 37-71 0Z"/>
+  <path fill="#D69079" d="m238 115-61 31-49 54 31 40 29-20-12 248c40 23 130 23 172 0l-12-248 29 20 31-40-49-54-61-31c-17 37-54 37-71 0Z"/>
+  <path stroke="#8D4D43" stroke-width="4" d="m238 115 30 88m41-88-41 88m-63 17 64 41 63-41m-64 41v224"/>
+  <path fill="#334A41" d="M0 547c83-24 136-5 184 35l-20 58H0v-93Zm480-39c-73-9-119 18-158 69l17 63h141V508Z"/>
+  <path fill="#E2B59D" d="M67 119c32-21 70-12 93 10l-31 35c-26-7-43-2-55 16l-30-28c5-13 13-24 23-33Zm253-4c33-16 69-3 87 22l-35 30c-23-10-41-7-55 10l-27-32c7-12 17-22 30-30Z"/>
+  <circle cx="240" cy="520" r="23" fill="#E8C6B4" fill-opacity=".65"/>
+</svg>

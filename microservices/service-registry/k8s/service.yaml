@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-registry
+  namespace: shopsphere
+  labels:
+    app: service-registry
+    tier: infrastructure
+spec:
+  type: ClusterIP
+  selector:
+    app: service-registry
+  ports:
+    - name: http
+      port: 8761
+      targetPort: 8761
+      protocol: TCP

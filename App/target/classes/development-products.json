@@ -1,0 +1,992 @@
+[
+  {
+    "name": "Essence Mascara Lash Princess",
+    "description": "Explore Essence Mascara Lash Princess, a beauty essential selected to add a polished touch to your everyday routine.",
+    "price": 849,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+    "categoryName": "Beauty",
+    "categoryDescription": "Beauty and personal-care essentials."
+  },
+  {
+    "name": "Eyeshadow Palette with Mirror",
+    "description": "Explore Eyeshadow Palette with Mirror, a beauty essential selected to add a polished touch to your everyday routine.",
+    "price": 1699,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+    "categoryName": "Beauty",
+    "categoryDescription": "Beauty and personal-care essentials."
+  },
+  {
+    "name": "Powder Canister",
+    "description": "Explore Powder Canister, a beauty essential selected to add a polished touch to your everyday routine.",
+    "price": 1274,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+    "categoryName": "Beauty",
+    "categoryDescription": "Beauty and personal-care essentials."
+  },
+  {
+    "name": "Red Lipstick",
+    "description": "Explore Red Lipstick, a beauty essential selected to add a polished touch to your everyday routine.",
+    "price": 1104,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+    "categoryName": "Beauty",
+    "categoryDescription": "Beauty and personal-care essentials."
+  },
+  {
+    "name": "Red Nail Polish",
+    "description": "Explore Red Nail Polish, a beauty essential selected to add a polished touch to your everyday routine.",
+    "price": 764,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+    "categoryName": "Beauty",
+    "categoryDescription": "Beauty and personal-care essentials."
+  },
+  {
+    "name": "Calvin Klein CK One",
+    "description": "Discover Calvin Klein CK One, a fragrance pick for a distinctive finishing touch to everyday wear and special occasions.",
+    "price": 4249,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+    "categoryName": "Fragrance",
+    "categoryDescription": "Fragrances for everyday wear and special occasions."
+  },
+  {
+    "name": "Chanel Coco Noir Eau De",
+    "description": "Discover Chanel Coco Noir Eau De, a fragrance pick for a distinctive finishing touch to everyday wear and special occasions.",
+    "price": 11049,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+    "categoryName": "Fragrance",
+    "categoryDescription": "Fragrances for everyday wear and special occasions."
+  },
+  {
+    "name": "Dior J'adore",
+    "description": "Discover Dior J'adore, a fragrance pick for a distinctive finishing touch to everyday wear and special occasions.",
+    "price": 7649,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+    "categoryName": "Fragrance",
+    "categoryDescription": "Fragrances for everyday wear and special occasions."
+  },
+  {
+    "name": "Dolce Shine Eau de",
+    "description": "Discover Dolce Shine Eau de, a fragrance pick for a distinctive finishing touch to everyday wear and special occasions.",
+    "price": 5949,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+    "categoryName": "Fragrance",
+    "categoryDescription": "Fragrances for everyday wear and special occasions."
+  },
+  {
+    "name": "Gucci Bloom Eau de",
+    "description": "Discover Gucci Bloom Eau de, a fragrance pick for a distinctive finishing touch to everyday wear and special occasions.",
+    "price": 6799,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+    "categoryName": "Fragrance",
+    "categoryDescription": "Fragrances for everyday wear and special occasions."
+  },
+  {
+    "name": "Annibale Colombo Bed",
+    "description": "Discover Annibale Colombo Bed, a functional and considered piece for your living space.",
+    "price": 161499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+    "categoryName": "Furniture",
+    "categoryDescription": "Furniture and considered pieces for living spaces."
+  },
+  {
+    "name": "Annibale Colombo Sofa",
+    "description": "Discover Annibale Colombo Sofa, a functional and considered piece for your living space.",
+    "price": 212499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+    "categoryName": "Furniture",
+    "categoryDescription": "Furniture and considered pieces for living spaces."
+  },
+  {
+    "name": "Bedside Table African Cherry",
+    "description": "Discover Bedside Table African Cherry, a functional and considered piece for your living space.",
+    "price": 25499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+    "categoryName": "Furniture",
+    "categoryDescription": "Furniture and considered pieces for living spaces."
+  },
+  {
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "description": "Discover Knoll Saarinen Executive Conference Chair, a functional and considered piece for your living space.",
+    "price": 42499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+    "categoryName": "Furniture",
+    "categoryDescription": "Furniture and considered pieces for living spaces."
+  },
+  {
+    "name": "Wooden Bathroom Sink With Mirror",
+    "description": "Discover Wooden Bathroom Sink With Mirror, a functional and considered piece for your living space.",
+    "price": 67999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+    "categoryName": "Furniture",
+    "categoryDescription": "Furniture and considered pieces for living spaces."
+  },
+  {
+    "name": "Apple",
+    "description": "Stock up on Apple, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 169,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Beef Steak",
+    "description": "Stock up on Beef Steak, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 1104,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Cat Food",
+    "description": "Stock up on Cat Food, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 764,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Chicken Meat",
+    "description": "Stock up on Chicken Meat, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 849,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Cooking Oil",
+    "description": "Stock up on Cooking Oil, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 424,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Cucumber",
+    "description": "Stock up on Cucumber, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 127,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Dog Food",
+    "description": "Stock up on Dog Food, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 934,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Eggs",
+    "description": "Stock up on Eggs, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 254,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Fish Steak",
+    "description": "Stock up on Fish Steak, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 1274,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Green Bell Pepper",
+    "description": "Stock up on Green Bell Pepper, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 110,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Green Chili Pepper",
+    "description": "Stock up on Green Chili Pepper, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 84,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Honey Jar",
+    "description": "Stock up on Honey Jar, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 594,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Ice Cream",
+    "description": "Stock up on Ice Cream, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 467,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Juice",
+    "description": "Stock up on Juice, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 339,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Kiwi",
+    "description": "Stock up on Kiwi, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 212,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Lemon",
+    "description": "Stock up on Lemon, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 67,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Milk",
+    "description": "Stock up on Milk, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 297,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Mulberry",
+    "description": "Stock up on Mulberry, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 424,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Nescafe Coffee",
+    "description": "Stock up on Nescafe Coffee, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 679,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Potatoes",
+    "description": "Stock up on Potatoes, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 195,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Protein Powder",
+    "description": "Stock up on Protein Powder, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 1699,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Red Onions",
+    "description": "Stock up on Red Onions, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 169,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Rice",
+    "description": "Stock up on Rice, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 509,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Soft Drinks",
+    "description": "Stock up on Soft Drinks, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 169,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Strawberry",
+    "description": "Stock up on Strawberry, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 339,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Tissue Paper Box",
+    "description": "Stock up on Tissue Paper Box, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 212,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Water",
+    "description": "Stock up on Water, a practical grocery essential for your kitchen and everyday meals.",
+    "price": 84,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
+    "categoryName": "Grocery",
+    "categoryDescription": "Everyday grocery and pantry essentials."
+  },
+  {
+    "name": "Decoration Swing",
+    "description": "Bring Decoration Swing into your home as a decorative accent for a personal, welcoming space.",
+    "price": 5099,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
+    "categoryName": "Home Decor",
+    "categoryDescription": "Decorative accents for personal, welcoming spaces."
+  },
+  {
+    "name": "Family Tree Photo Frame",
+    "description": "Bring Family Tree Photo Frame into your home as a decorative accent for a personal, welcoming space.",
+    "price": 2549,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
+    "categoryName": "Home Decor",
+    "categoryDescription": "Decorative accents for personal, welcoming spaces."
+  },
+  {
+    "name": "House Showpiece Plant",
+    "description": "Bring House Showpiece Plant into your home as a decorative accent for a personal, welcoming space.",
+    "price": 3399,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+    "categoryName": "Home Decor",
+    "categoryDescription": "Decorative accents for personal, welcoming spaces."
+  },
+  {
+    "name": "Plant Pot",
+    "description": "Bring Plant Pot into your home as a decorative accent for a personal, welcoming space.",
+    "price": 1274,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+    "categoryName": "Home Decor",
+    "categoryDescription": "Decorative accents for personal, welcoming spaces."
+  },
+  {
+    "name": "Table Lamp",
+    "description": "Bring Table Lamp into your home as a decorative accent for a personal, welcoming space.",
+    "price": 4249,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+    "categoryName": "Home Decor",
+    "categoryDescription": "Decorative accents for personal, welcoming spaces."
+  },
+  {
+    "name": "Bamboo Spatula",
+    "description": "Make room for Bamboo Spatula among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 679,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Black Aluminium Cup",
+    "description": "Make room for Black Aluminium Cup among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 509,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Black Whisk",
+    "description": "Make room for Black Whisk among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 849,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Boxed Blender",
+    "description": "Make room for Boxed Blender among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 3399,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Carbon Steel Wok",
+    "description": "Make room for Carbon Steel Wok among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 2549,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Chopping Board",
+    "description": "Make room for Chopping Board among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1104,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Citrus Squeezer Yellow",
+    "description": "Make room for Citrus Squeezer Yellow among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 764,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Egg Slicer",
+    "description": "Make room for Egg Slicer among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 594,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Electric Stove",
+    "description": "Make room for Electric Stove among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 4249,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Fine Mesh Strainer",
+    "description": "Make room for Fine Mesh Strainer among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 849,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Fork",
+    "description": "Make room for Fork among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 339,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Glass",
+    "description": "Make room for Glass among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 424,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Grater Black",
+    "description": "Make room for Grater Black among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 934,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Hand Blender",
+    "description": "Make room for Hand Blender among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 2974,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Ice Cube Tray",
+    "description": "Make room for Ice Cube Tray among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 509,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Kitchen Sieve",
+    "description": "Make room for Kitchen Sieve among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 679,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Knife",
+    "description": "Make room for Knife among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1274,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Lunch Box",
+    "description": "Make room for Lunch Box among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1104,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Microwave Oven",
+    "description": "Make room for Microwave Oven among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 7649,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Mug Tree Stand",
+    "description": "Make room for Mug Tree Stand among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1359,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Pan",
+    "description": "Make room for Pan among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 2124,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Plate",
+    "description": "Make room for Plate among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 339,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Red Tongs",
+    "description": "Make room for Red Tongs among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 594,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Silver Pot With Glass Cap",
+    "description": "Make room for Silver Pot With Glass Cap among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 3399,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Slotted Turner",
+    "description": "Make room for Slotted Turner among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 764,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Spice Rack",
+    "description": "Make room for Spice Rack among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1699,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Spoon",
+    "description": "Make room for Spoon among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 424,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Tray",
+    "description": "Make room for Tray among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1444,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Wooden Rolling Pin",
+    "description": "Make room for Wooden Rolling Pin among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 1019,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Yellow Peeler",
+    "description": "Make room for Yellow Peeler among your everyday kitchen tools for cooking, serving, and food preparation.",
+    "price": 509,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
+    "categoryName": "Home & Kitchen",
+    "categoryDescription": "Useful tools and essentials for cooking and serving."
+  },
+  {
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "description": "Meet Apple MacBook Pro 14 Inch Space Grey, a portable computer suited to work, study, and creative projects.",
+    "price": 169999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+    "categoryName": "Laptops",
+    "categoryDescription": "Portable computers for work, study, and creative projects."
+  },
+  {
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "description": "Meet Asus Zenbook Pro Dual Screen Laptop, a portable computer suited to work, study, and creative projects.",
+    "price": 152999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+    "categoryName": "Laptops",
+    "categoryDescription": "Portable computers for work, study, and creative projects."
+  },
+  {
+    "name": "Huawei Matebook X Pro",
+    "description": "Meet Huawei Matebook X Pro, a portable computer suited to work, study, and creative projects.",
+    "price": 118999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+    "categoryName": "Laptops",
+    "categoryDescription": "Portable computers for work, study, and creative projects."
+  },
+  {
+    "name": "Lenovo Yoga 920",
+    "description": "Meet Lenovo Yoga 920, a portable computer suited to work, study, and creative projects.",
+    "price": 93499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+    "categoryName": "Laptops",
+    "categoryDescription": "Portable computers for work, study, and creative projects."
+  },
+  {
+    "name": "New DELL XPS 13 9300 Laptop",
+    "description": "Meet New DELL XPS 13 9300 Laptop, a portable computer suited to work, study, and creative projects.",
+    "price": 127499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+    "categoryName": "Laptops",
+    "categoryDescription": "Portable computers for work, study, and creative projects."
+  },
+  {
+    "name": "Blue & Black Check Shirt",
+    "description": "Wear Blue & Black Check Shirt as a versatile wardrobe staple for comfortable everyday dressing.",
+    "price": 2549,
+    "stockQuantity": 12,
+    "imageUrl": "https://image.hm.com/assets/hm/f1/b8/f1b8308f0756851db110ccfcb198c0f6a34cc9d7.jpg?imwidth=396",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Gigabyte Aorus Men Tshirt",
+    "description": "Wear Gigabyte Aorus Men Tshirt as a versatile wardrobe staple for comfortable everyday dressing.",
+    "price": 2124,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Man Plaid Shirt",
+    "description": "Wear Man Plaid Shirt as a versatile wardrobe staple for comfortable everyday dressing.",
+    "price": 2974,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Man Short Sleeve Shirt",
+    "description": "Wear Man Short Sleeve Shirt as a versatile wardrobe staple for comfortable everyday dressing.",
+    "price": 1699,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Men Check Shirt",
+    "description": "Wear Men Check Shirt as a versatile wardrobe staple for comfortable everyday dressing.",
+    "price": 2379,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Nike Air Jordan 1 Red And Black",
+    "description": "Choose Nike Air Jordan 1 Red And Black for everyday wear with a sport-inspired finish.",
+    "price": 12749,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+    "categoryName": "Shoes",
+    "categoryDescription": "Footwear for everyday wear and active pursuits."
+  },
+  {
+    "name": "Nike Baseball Cleats",
+    "description": "Choose Nike Baseball Cleats for everyday wear with a sport-inspired finish.",
+    "price": 6799,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
+    "categoryName": "Shoes",
+    "categoryDescription": "Footwear for everyday wear and active pursuits."
+  },
+  {
+    "name": "Puma Future Rider Trainers",
+    "description": "Choose Puma Future Rider Trainers for everyday wear with a sport-inspired finish.",
+    "price": 7649,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+    "categoryName": "Shoes",
+    "categoryDescription": "Footwear for everyday wear and active pursuits."
+  },
+  {
+    "name": "Sports Sneakers Off White & Red",
+    "description": "Choose Sports Sneakers Off White & Red for everyday wear with a sport-inspired finish.",
+    "price": 10199,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+    "categoryName": "Shoes",
+    "categoryDescription": "Footwear for everyday wear and active pursuits."
+  },
+  {
+    "name": "Sports Sneakers Off White Red",
+    "description": "Choose Sports Sneakers Off White Red for everyday wear with a sport-inspired finish.",
+    "price": 9349,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+    "categoryName": "Shoes",
+    "categoryDescription": "Footwear for everyday wear and active pursuits."
+  },
+  {
+    "name": "Brown Leather Belt Watch",
+    "description": "Style Brown Leather Belt Watch as a practical finishing touch for everyday wear.",
+    "price": 7649,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+    "categoryName": "Watches",
+    "categoryDescription": "Practical timepieces and finishing touches for personal style."
+  },
+  {
+    "name": "Longines Master Collection",
+    "description": "Style Longines Master Collection as a practical finishing touch for everyday wear.",
+    "price": 127499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+    "categoryName": "Watches",
+    "categoryDescription": "Practical timepieces and finishing touches for personal style."
+  },
+  {
+    "name": "Rolex Cellini Date Black Dial",
+    "description": "Style Rolex Cellini Date Black Dial as a practical finishing touch for everyday wear.",
+    "price": 764999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+    "categoryName": "Watches",
+    "categoryDescription": "Practical timepieces and finishing touches for personal style."
+  },
+  {
+    "name": "Rolex Cellini Moonphase",
+    "description": "Style Rolex Cellini Moonphase as a practical finishing touch for everyday wear.",
+    "price": 1104999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
+    "categoryName": "Watches",
+    "categoryDescription": "Practical timepieces and finishing touches for personal style."
+  },
+  {
+    "name": "Rolex Datejust",
+    "description": "Style Rolex Datejust as a practical finishing touch for everyday wear.",
+    "price": 934999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
+    "categoryName": "Watches",
+    "categoryDescription": "Practical timepieces and finishing touches for personal style."
+  },
+  {
+    "name": "Rolex Submariner Watch",
+    "description": "Style Rolex Submariner Watch as a practical finishing touch for everyday wear.",
+    "price": 1189999,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+    "categoryName": "Watches",
+    "categoryDescription": "Practical timepieces and finishing touches for personal style."
+  },
+  {
+    "name": "Amazon Echo Plus",
+    "description": "Pair Amazon Echo Plus with your connected setup for convenient everyday use.",
+    "price": 8499,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+    "categoryName": "Accessories",
+    "categoryDescription": "Convenient accessories for connected everyday routines."
+  },
+  {
+    "name": "Apple Airpods",
+    "description": "Pair Apple Airpods with your connected setup for convenient everyday use.",
+    "price": 11049,
+    "stockQuantity": 12,
+    "imageUrl": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+    "categoryName": "Accessories",
+    "categoryDescription": "Convenient accessories for connected everyday routines."
+  },
+  {
+    "name": "Light Blue Regular Fit Oxford Shirt",
+    "description": "Visit the H&M product page for details.",
+    "price": 1999,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1257417002.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Black Slim Fit Easy-Iron Shirt",
+    "description": "Visit the H&M product page for details.",
+    "price": 1699,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1242812003.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Dark Brown Relaxed Fit Linen-Blend Resort Shirt",
+    "description": "Visit the H&M product page for details.",
+    "price": 999,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1358449001.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Light Green Checked Relaxed Fit Cotton Shirt",
+    "description": "Visit the H&M product page for details.",
+    "price": 899,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1310198005.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Light Denim Brown Cotton Twill Overshirt",
+    "description": "Visit the H&M product page for details.",
+    "price": 1399,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1355734001.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Beige Slim Fit Tailored Trousers",
+    "description": "Visit the H&M product page for details.",
+    "price": 1299,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1293156004.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Black Loose Fit Tailored Barrel Trousers",
+    "description": "Visit the H&M product page for details.",
+    "price": 1499,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1367793001.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Dark Beige Checked Slim Fit Suit Trousers",
+    "description": "Visit the H&M product page for details.",
+    "price": 999,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1262070006.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Dark Blue Relaxed Fit Tailored Linen-Blend Trousers",
+    "description": "Visit the H&M product page for details.",
+    "price": 1000,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1283074002.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  },
+  {
+    "name": "Black Loose Fit Cargo Trousers",
+    "description": "Visit the H&M product page for details.",
+    "price": 1399,
+    "stockQuantity": 0,
+    "externalUrl": "https://www2.hm.com/en_in/productpage.1346605001.html",
+    "categoryName": "Men's Clothing",
+    "categoryDescription": "Versatile wardrobe staples for everyday dressing."
+  }
+]
