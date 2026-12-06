@@ -1,0 +1,9 @@
+build/
+target/
+bin/
+.gradle/
+.settings/
+.vscode/
+frontend/node_modules/
+frontend/dist/
+*.log
