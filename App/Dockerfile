@@ -1,22 +1,18 @@
-# Multi-stage Dockerfile for ShopSphere Spring Boot Backend (Java 21 + Gradle)
-FROM eclipse-temurin:21-jdk-alpine AS builder
+FROM maven:3.9-eclipse-temurin-21 AS build
+
 WORKDIR /app
 
-COPY gradlew settings.gradle build.gradle ./
-COPY gradle ./gradle
-RUN chmod +x gradlew && ./gradlew dependencies --no-daemon || true
-
+COPY pom.xml .
 COPY src ./src
-RUN ./gradlew bootJar -x test --no-daemon
 
-FROM eclipse-temurin:21-jre-alpine
+RUN mvn clean package -DskipTests
+
+FROM eclipse-temurin:21-jre
+
 WORKDIR /app
 
-RUN addgroup -S shopsphere && adduser -S shopsphere -G shopsphere
-USER shopsphere
+COPY --from=build /app/target/shopora-backend-1.0.0.jar app.jar
 
-COPY --from=builder /app/build/libs/*.jar app.jar
+EXPOSE 8080
 
-EXPOSE 8086
-
-ENTRYPOINT ["java", "-XX:+UseContainerSupport", "-XX:MaxRAMPercentage=75.0", "-jar", "app.jar"]
+ENTRYPOINT ["java", "-jar", "app.jar"]

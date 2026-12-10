@@ -20,7 +20,7 @@ export default function AuthPage({ mode }) {
   const [email, setEmail] = useState("");
   const [phoneNumber, setPhoneNumber] = useState("");
   const [password, setPassword] = useState("");
-  const [showRegistrationPassword, setShowRegistrationPassword] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   const [passwordConfirmation, setPasswordConfirmation] = useState("");
   const [captchaAnswer, setCaptchaAnswer] = useState("");
   const [captchaQuestion, setCaptchaQuestion] = useState("");
@@ -266,7 +266,7 @@ export default function AuthPage({ mode }) {
                 <span>{isResetPassword ? "New password" : "Password"}</span>
                 <div className="auth-form__password-control">
                   <input
-                    type={isRegister && showRegistrationPassword ? "text" : "password"}
+                    type={showPassword ? "text" : "password"}
                     name="password"
                     autoComplete={isRegister || isResetPassword ? "new-password" : "current-password"}
                     value={password}
@@ -275,17 +275,24 @@ export default function AuthPage({ mode }) {
                     maxLength={72}
                     required
                   />
-                  {isRegister && (
-                    <button
-                      className="auth-form__password-toggle"
-                      type="button"
-                      aria-label={showRegistrationPassword ? "Hide password" : "Show password"}
-                      aria-pressed={showRegistrationPassword}
-                      onClick={() => setShowRegistrationPassword((visible) => !visible)}
-                    >
-                      {showRegistrationPassword ? "Hide" : "Show"}
-                    </button>
-                  )}
+                  <button
+                    className="auth-form__password-toggle"
+                    type="button"
+                    aria-label={showPassword ? "Hide password" : "Show password"}
+                    aria-pressed={showPassword}
+                    onClick={() => setShowPassword((visible) => !visible)}
+                  >
+                    {showPassword ? (
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 3l18 18M10.6 10.7a2 2 0 0 0 2.7 2.7M9.9 4.2A10.7 10.7 0 0 1 12 4c5.5 0 9.2 4.5 10 8-0.3 1.4-1.2 3-2.4 4.3M6.3 6.3C4.2 7.7 2.8 9.7 2 12c.8 3.5 4.5 8 10 8 1.6 0 3-.4 4.2-1" />
+                      </svg>
+                    ) : (
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M2 12c.8-3.5 4.5-8 10-8s9.2 4.5 10 8c-.8 3.5-4.5 8-10 8S2.8 15.5 2 12z" />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    )}
+                  </button>
                 </div>
               </label>
             )}

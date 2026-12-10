@@ -2,6 +2,20 @@
     "java.compile.nullAnalysis.mode": "automatic",
     "java.configuration.updateBuildConfiguration": "interactive",
     "java.debug.settings.onBuildFailureProceed": true,
+    "java.jdt.ls.java.home": "C:\\Program Files\\Microsoft\\jdk-25.0.5.103-hotspot",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Program Files\\Microsoft\\jdk-25.0.5.103-hotspot",
+            "default": true
+        }
+    ],
+    "maven.terminal.customEnv": [
+        {
+            "environmentVariable": "JAVA_HOME",
+            "value": "C:\\Program Files\\Microsoft\\jdk-25.0.5.103-hotspot"
+        }
+    ],
     "search.useGlobalIgnoreFiles": false,
     "search.useParentIgnoreFiles": false,
     "search.useIgnoreFiles": false

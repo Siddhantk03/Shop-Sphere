@@ -1445,23 +1445,35 @@ a {
 }
 
 .auth-form__password-control input {
-  padding-right: 58px;
+  padding-right: 44px;
 }
 
 .auth-form__password-toggle {
   position: absolute;
   top: 50%;
   right: 9px;
-  padding: 4px;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transform: translateY(-50%);
   border: 0;
   border-radius: 3px;
   color: #43535a;
   background: transparent;
-  font: inherit;
-  font-size: 11px;
-  font-weight: 650;
   cursor: pointer;
+}
+
+.auth-form__password-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .auth-form__password-toggle:focus-visible {
