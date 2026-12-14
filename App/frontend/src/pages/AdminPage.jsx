@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { requestJson } from "../services/apiClient.js";
 import { getCsrfToken, getCurrentUser } from "../services/authService.js";
+import HealthMonitor from "../components/HealthMonitor.jsx";
 import { getAuthPageUrl } from "../utils/authRoutes.js";
 
 const TABS = [
   ["dashboard", "Overview"],
+  ["health", "System health"],
   ["products", "Products"],
   ["categories", "Categories"],
   ["orders", "Orders"],
@@ -469,6 +471,8 @@ export default function AdminPage() {
               onDateRangeChange={setDateRange}
             />
           )}
+
+          {tab === "health" && <HealthMonitor refreshKey={refreshKey} />}
 
           {tab === "products" && (
             <section className="admin-panel">
